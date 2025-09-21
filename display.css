@@ -1,0 +1,46 @@
+h1{
+    display:block;
+}
+h2{
+    display:inline;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+@keyframes jawa{
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    animation: jawa 0.5s ease-in infinite alternate;
+}
+
+button{
+   background-color: pink;
+   transition: 0,5s;
+   color: white;
+   width: 150px;
+   height: 50px;
+   margin: 50px;
+}
+
+button:hover {
+    background-color: violet;
+}
+
+@media (max-width: 1200px){
+    body {
+        background-color: pink;
+    }
+}

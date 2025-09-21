@@ -1,0 +1,21 @@
+div{
+    display: block;
+    text-align: center;
+    align-items: center;
+    height: 200px;
+    margin: 50px;
+}
+
+button{
+    background-color: blueviolet;
+    transition: 0.5s;
+    color: white;
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+}
+
+button:hover{
+    background-color: pink;
+}
+
